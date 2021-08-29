@@ -1,1 +1,1 @@
-Rakenduste programmeerimine 2021 wiki
+####  Alusta peatükist [[Seadistamine]] 😊
