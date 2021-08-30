@@ -4,8 +4,10 @@ Paigalda endale algse keskkonna käivitamiseks vajaminev tarkvara
 * [Node.js](https://nodejs.org/en/)
 * [Docker](https://www.docker.com/)
 * [Postman](https://www.getpostman.com/apps)
+* [IntelliJ Ultimate](https://www.jetbrains.com/idea/download)
 
 Koodiredaktoriks kasuta seda, mis rohkem meeldib nt [vscode](https://code.visualstudio.com/).
+Java koodiredaktoriks kasuta IntelliJ Ultimate
 
 ## Abikäsud
 
