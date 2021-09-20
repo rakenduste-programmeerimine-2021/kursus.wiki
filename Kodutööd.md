@@ -10,7 +10,7 @@ Tähtaeg 17.09.2021
 
 #### 2021-09-20
 
-2. Reacti frontendis tee kõik täpselt järgi nagu tegime Item'ga, Category'ga. Testi, et kategooriad oleksid lisatavad ja nähtavad kui GET requesti teed. Proovi teha ka CategoryType valimine <select><option><option><select> abil, mis võib vabalt jäädagi ainsaks erinevuseks Item-i flowga.
+2. Reacti frontendis tee kõik täpselt järgi nagu tegime Item'ga, Category'ga. Testi, et kategooriad oleksid lisatavad ja nähtavad kui GET requesti teed. Proovi teha ka CategoryType valimine "<select><option><option><select>" abil, mis võib vabalt jäädagi ainsaks erinevuseks Item-i flowga.
 
 Ülesehitus on vabalt valida, kas kategooriate juurde pääseb Home lehelt nupu kaudu või navbarist.
 
