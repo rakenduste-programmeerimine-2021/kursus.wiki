@@ -56,6 +56,8 @@ Või lisada veidi keerulisem lahendus
 * Saada body-ga kaasa JSON objekt millega tahetakse üle kirjutada
 * Võib toimuda ülekirjutamine
 
+Võib ka alternatiivina lisada skeemasse `updatedAt` ja lihtsalt uuendada seda, kui uuendus toimub :)
+
 Seoses eelmise reedese (17.09) kodutöö mitte andmisega on vaja teha järgmised asjad:
 * Tutvuda põhjalikult lingiga https://github.com/rakenduste-programmeerimine-2021/kursus/wiki/Eesrakenduse-sissejuhatus 
 * Tutvuda ja läbi vaadata `Lingid abiks`
