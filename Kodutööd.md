@@ -21,3 +21,11 @@ CategoryList page üleval on nupp "Lisa kategooria", mis suunab AddCategory Page
 Lae üles Githubi ja saada meile Githubi repositooriumi link või lühike sõnum e-mailina, et kood on üleval sinu Githubis.
 
 Tähtaeg 01.10.2021
+
+#### 2021-10-01
+##### Tunnitöö:
+
+1. Käivitage local-devis endale https://github.com/rakenduste-programmeerimine-2021/lessons/tree/main/2021-09-17
+2. Vaadake Dockerist, et nii frontend, mongo kui ka backend töötavad
+3. Ühendage MongoDB Compassiga mongo andmebaasi (kasutaja/parooliga root, mida me määrasime docker-compose.yml failis)
+4. ...
