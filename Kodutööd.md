@@ -40,6 +40,26 @@ Tähtaeg 01.10.2021
 6. Installige korralikult kõik ära vastavalt `README`-le `Lokaalne setup`
 7. Nüüd on meil endpointe rohkem, tehke `GET` päring `Postman`-ga `localhost:8081/api/item/` ja peaksite saama tühja massiivi `[]`
 8. Vaadake, kus asub koodis see koht, mis selle GET endpoindi eest vastutab
-9. Nüüd tehke `POST` päring `localhost:8081/api/item/create` pihta ja peaksite saama vastuseks `yay`
+9. Nüüd tehke `POST` päring `localhost:8081/api/item/create` pihta ja peaksite saama vastuseks `yay`, millele järgneb ID
 10. Kontrollige nüüd `MongoDB Compassiga`, kas `if18` andmebaasi (või kui te ära muutsite, ja saate seda veel muuta `docker-compose.yml` failis `MONGODB_URI` väärtuses `mongodb://root:root@mongo/if18?authSource=admin` kohta kus asub `if18`) tekkis `collection` nimega `items` ja kas seal on tekkinud kirje. Kui ei, võib uuesti teha päring selle endpoindi kohta, siis uuesti kontrollida.
-11. ...
+11. Vaadake, kus asub koodis see koht, mis selle POST endpoindi eest vastutab.
+12. Nüüd tutvuge, mis asi on see `Item`, mida sisse impordime ja mis `schema` endast kujutab ja kas see on arusaadav
+13. Nüüd proovige koodist aru saada ja leida vastav endpoint, et teha DELETE päring ja kustutada `item`.
+14. Tutvuge üldse koodi ja failide struktuuriga.
+
+**Koduseks** tööks jääks täiendada `UPDATE` endpointi, et oleks võimalik muuta. Üks võimalus oleks lihtsalt teha mingisugune muutus näiteks:
+* Leida vastav kirje kui eksisteerib
+* Suurendada näiteks kvaliteedi numbrit ühe võrra iga kord kui `UPDATE` toimub (las läheb üle 99)
+* Salvestada uuesti sama item
+
+Või lisada veidi keerulisem lahendus
+* Saada body-ga kaasa JSON objekt millega tahetakse üle kirjutada
+* Võib toimuda ülekirjutamine
+
+Seoses eelmise reedese (17.09) kodutöö mitte andmisega on vaja teha järgmised asjad:
+* Tutvuda põhjalikult lingiga https://github.com/rakenduste-programmeerimine-2021/kursus/wiki/Eesrakenduse-sissejuhatus 
+* Tutvuda ja läbi vaadata `Lingid abiks`
+* Teha läbi seal olevad näited `input fieldiga`, et kuidas lahtrisse kirjutamisel `state` pidevalt uueneks
+* Teha ka seal all pool toodud `Kodus` ülesanded läbi
+
+Tähtaeg: 15.10.2021 (hea oleks tutvuda nende asjadega järgmiseks meie tunniks)
