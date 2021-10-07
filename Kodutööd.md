@@ -1,6 +1,6 @@
 ## Kodutööd
 
-#### 2021-09-06
+#### 2021-10-04
 
 1. Front-end kujundus Reactis. Katseta ja otsi iseseisvalt kuidas erinevaid elemente kujundada. Vaata, kuidas kujundamise menüüriba (navbar).
 
