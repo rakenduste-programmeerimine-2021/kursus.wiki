@@ -1,5 +1,13 @@
 ## Kodutööd
 
+#### 2021-09-06
+
+1. Front-end kujundus Reactis. Katseta ja otsi iseseisvalt kuidas erinevaid elemente kujundada. Vaata, kuidas kujundamise menüüriba (navbar).
+
+Lae üles Githubi readme.md faili pildid kuidas rakenduse kujundasid ja saada Githubi repositooriumi link. Ilma piltideta repositooriumi readme-s kodutööd esitatuks ei loeta.
+
+Tähtaeg 25.10.2021 loengu ajaks
+
 #### 2021-10-01
 ##### Tunnitöö:
 
