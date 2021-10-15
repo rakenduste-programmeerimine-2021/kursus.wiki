@@ -27,7 +27,7 @@ Viimane versioon, kus pooleli jäime: https://github.com/rakenduste-programmeeri
 
 Ehk nüüd on header alati saadaval igal `/` pathil lisaks teistele ja muidugi muuda muud `route`id ka ära ja `ShowMagic` pole meil enam vaja :) Headeris oleksid lingid teistele komponentidele läbi `route pathi` kasutades `react-router-dom` `linkimist` (ehk mitte käsitsi `<a href..`) https://reactrouter.com/web/api/Link
 
-4. Loo ka postide kuvamiseks eraldi leht, kus esitad tabeli (https://ant.design/components/table/) kujul tulemused ja võid postidele muud väärtused ka juurde lisada (näiteks lisaja tänu sisse registreerimisele/sisse logimisele, kuupäev) ja võimalusel lisada ka postituse muutmise funktsionaalsus :)
+4. Loo ka postide kuvamiseks eraldi leht, kus esitad tabeli (https://ant.design/components/table/) kujul tulemused ja postidele oleks vaja juurde lisada veel informatsiooni (näiteks kasutaja, kes lisas/muutis postitust, kuupäev) ja võimalusel lisada ka postituse muutmise funktsionaalsus :)
 
 5. Selleks oleks vaja luua sisse logimise ja registreerumise komponendid ka (ei pea otseselt olema kaitstud lehti veel, aga et need komponendid oleksid olemas). Pärast sisse logimist võiks token ja user info olla salvestatud globaalsesse state-i selleks läbitehtud kohta.
 
