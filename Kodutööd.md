@@ -8,7 +8,7 @@ Seekord on mahukam ja rohkem iseseisvat tööd sisaldav kodutöö:
 
 Viimane versioon, kus pooleli jäime: https://github.com/rakenduste-programmeerimine-2021/lessons/tree/main/2021-10-15
 
-##### 1. osa - Lisada Ant Design UI library 
+##### ⭐ 1. osa - Lisada Ant Design UI library 
 **(Pärast `08.11` projekti võite kasutada ükskõik millist UI teeki, igasuguseid valikuid leiab https://github.com/bradtraversy/design-resources-for-developers#react-ui-libraries ja tutvuge üldse igasuguste nende erinevate disaini ressurssidega seal lehel)**
 
 1. Tutvuda https://ant.design/docs/react/introduce ja lisada projekti
@@ -35,7 +35,7 @@ Ehk nüüd on header alati saadaval igal `/` pathil lisaks teistele ja muidugi m
 
 **PS! Kasutage Ant Designi nuppe https://ant.design/components/button/ ja ikoone https://ant.design/components/icon/ jms**
 
-##### 2. osa - Täiendada backendi funktsionaalsust ja viia muudatused ka sünkrooni frontendiga
+##### ⭐ 2. osa - Täiendada backendi funktsionaalsust ja viia muudatused ka sünkrooni frontendiga
 
 1. Muuta `item` `controllers/models/routes` postituse omaks näiteks (võite ka mingi muu teema üldse peale postituste ka valida nt todo list vms)
 
@@ -43,7 +43,7 @@ Ehk nüüd on header alati saadaval igal `/` pathil lisaks teistele ja muidugi m
 
 3. Teha lõpuni ja korrigeerida `globaalses states` `POSTS_UPDATE`, kus oleks võimalik backendist fetchida kogu list postitustest (või enda valitud asjadest) ning komponendi (antud juhul `pages/Posts.js`) laadimisel toimuks päring backendi ja muutuks `contexti põhjal global state` ja oleksid andmed kuvatud (tuleb korreigeerida ka `store/actions.js`, ja soovi korral `posts` võtmasõna igal pool)
 
-##### 3. osa - Tutvuda erinevate valideerimise meetoditega
+##### ⭐ 3. osa - Tutvuda erinevate valideerimise meetoditega
 
 1. Vaadata kriitiliselt üle `routes/auth.js` `express-validator` <sup>(express-validator is a set of express.js middlewares that wraps validator.js validator and sanitizer functions)</sup> `validator` meetodid https://github.com/validatorjs/validator.js
 
@@ -53,7 +53,7 @@ Ehk nüüd on header alati saadaval igal `/` pathil lisaks teistele ja muidugi m
 
 4. Samuti võiks lisada `escape` meetodi (püüa ka aru saada, et miks).
 
-##### VALIKULINE 4. osa - turvalisus
+##### ⭐ 4. osa (VALIKULINE) - turvalisus
 
 1. Uurida iseseisvalt XSS rünnakute kohta
 
@@ -72,7 +72,7 @@ Lae üles Githubi readme.md faili pildid kuidas rakenduse kujundasid ja saada Gi
 **👉 Tähtaeg 25.10.2021 loengu ajaks**
 
 ### 🌞 2021-10-01
-#### Tunnitöö
+#### ⭐ Tunnitöö
 
 1. Käivitage `local-dev`is endale https://github.com/rakenduste-programmeerimine-2021/lessons/tree/main/2021-09-17
 2. Vaadake Dockerist, et nii frontend, mongo kui ka backend töötavad
@@ -96,7 +96,7 @@ Lae üles Githubi readme.md faili pildid kuidas rakenduse kujundasid ja saada Gi
 13. Nüüd proovige koodist aru saada ja leida vastav endpoint, et teha DELETE päring ja kustutada `item`.
 14. Tutvuge üldse koodi ja failide struktuuriga.
 
-#### Kodutöö
+#### ⭐ Kodutöö
 **Koduseks** tööks jääks täiendada `UPDATE` endpointi, et oleks võimalik muuta. Üks võimalus oleks lihtsalt teha mingisugune muutus näiteks:
 * Leida vastav kirje kui eksisteerib
 * Suurendada näiteks kvaliteedi numbrit ühe võrra iga kord kui `UPDATE` toimub (las läheb üle 99)
