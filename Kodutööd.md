@@ -8,7 +8,9 @@ Seekord on mahukam ja rohkem iseseisvat tööd sisaldav kodutöö:
 
 Viimane versioon, kus pooleli jäime: https://github.com/rakenduste-programmeerimine-2021/lessons/tree/main/2021-10-15
 
-##### 1. osa - Lisada Ant Design UI library (pärast `08.11` projekti võite kasutada ükskõik millist UI teeki, igasuguseid valikuid leiab https://github.com/bradtraversy/design-resources-for-developers#react-ui-libraries ja tutvuge üldse igasuguste nende erinevate disaini ressurssidega seal lehel)
+##### 1. osa - Lisada Ant Design UI library 
+**(Pärast `08.11` projekti võite kasutada ükskõik millist UI teeki, igasuguseid valikuid leiab https://github.com/bradtraversy/design-resources-for-developers#react-ui-libraries ja tutvuge üldse igasuguste nende erinevate disaini ressurssidega seal lehel)**
+
 1. Tutvuda https://ant.design/docs/react/introduce ja lisada projekti
 2. Luua üldine layout lehel kasutades https://ant.design/components/layout/ abi
 3. Lisada ka menüü sellisel kujul, et oleks headeris saadaval ja header oleks eraldi loodud komponent (`components/Header.js` kohas näiteks, mis kajastub kõikidel lehtedel, selleks muuda `App.js` koodi vastavalt:
@@ -70,7 +72,7 @@ Lae üles Githubi readme.md faili pildid kuidas rakenduse kujundasid ja saada Gi
 **👉 Tähtaeg 25.10.2021 loengu ajaks**
 
 ### 🌞 2021-10-01
-#### Tunnitöö:
+#### Tunnitöö
 
 1. Käivitage `local-dev`is endale https://github.com/rakenduste-programmeerimine-2021/lessons/tree/main/2021-09-17
 2. Vaadake Dockerist, et nii frontend, mongo kui ka backend töötavad
@@ -94,6 +96,7 @@ Lae üles Githubi readme.md faili pildid kuidas rakenduse kujundasid ja saada Gi
 13. Nüüd proovige koodist aru saada ja leida vastav endpoint, et teha DELETE päring ja kustutada `item`.
 14. Tutvuge üldse koodi ja failide struktuuriga.
 
+#### Kodutöö
 **Koduseks** tööks jääks täiendada `UPDATE` endpointi, et oleks võimalik muuta. Üks võimalus oleks lihtsalt teha mingisugune muutus näiteks:
 * Leida vastav kirje kui eksisteerib
 * Suurendada näiteks kvaliteedi numbrit ühe võrra iga kord kui `UPDATE` toimub (las läheb üle 99)
