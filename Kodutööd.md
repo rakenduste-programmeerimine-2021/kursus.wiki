@@ -1,6 +1,6 @@
 ## Kodutööd
 
-### 🌞 2021-10-15
+### 5️⃣ 🌞 2021-10-15
 
 ‼️ **Tuletan endiselt meelde, et kõik kodutööd peavad olema esitatud õigeaegselt ja selle kohta saata e-mail meile mõlemale, kui te mingil tervislikel põhjustel peaksite hilinema kodutööga, andke kindlasti teada, oleme mõistlikud 😊 `08.11` kuupäevaks peavad olema kindlasti kõik kodutööd esitatud ja oma projektiga alustamisest teada anda, vastasel juhul on aine läbi kukutud** ‼️
 
@@ -63,7 +63,7 @@ Ehk nüüd on header alati saadaval igal `/` pathil lisaks teistele ja muidugi m
 
 **👉 Tähtaeg: 05.11.2021**
 
-### 🌞 2021-10-04
+### 4️⃣ 🌞 2021-10-04
 
 1. Front-end kujundus Reactis. Katseta ja otsi iseseisvalt kuidas erinevaid elemente kujundada. Vaata, kuidas kujundamise menüüriba (navbar).
 
@@ -71,7 +71,7 @@ Lae üles Githubi readme.md faili pildid kuidas rakenduse kujundasid ja saada Gi
 
 **👉 Tähtaeg 25.10.2021 loengu ajaks**
 
-### 🌞 2021-10-01
+### 3️⃣ 🌞 2021-10-01
 #### ⭐ Tunnitöö
 
 1. Käivitage `local-dev`is endale https://github.com/rakenduste-programmeerimine-2021/lessons/tree/main/2021-09-17
@@ -116,7 +116,7 @@ Seoses eelmise reedese (17.09) kodutöö mitte andmisega on vaja teha järgmised
 
 **👉 Tähtaeg: 15.10.2021 (hea oleks tutvuda nende asjadega järgmiseks meie tunniks)**
 
-### 🌞 2021-09-20
+### 2️⃣ 🌞 2021-09-20
 
 2. Reacti frontendis tee kõik täpselt järgi nagu tegime Item'ga, Category'ga. Testi, et kategooriad oleksid lisatavad ja nähtavad kui GET requesti teed. Proovi teha ka CategoryType valimine < select>< option>< option>< select> abil, mis võib vabalt jäädagi ainsaks erinevuseks Item-i flowga.
 
@@ -130,7 +130,7 @@ Lae üles Githubi ja saada meile Githubi repositooriumi link või lühike sõnum
 
 **👉 Tähtaeg 01.10.2021**
 
-### 🌞 2021-09-06
+### 1️⃣ 🌞 2021-09-06
 
 1. Java backendis tee kõik täpselt järgi nagu tegime Item'ga, Category'ga. Testi Postmanis.
 
