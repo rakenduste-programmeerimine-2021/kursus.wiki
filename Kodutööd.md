@@ -67,6 +67,8 @@ Ehk nüüd on header alati saadaval igal `/` pathil lisaks teistele ja muidugi m
 
 1. Front-end kujundus Reactis. Katseta ja otsi iseseisvalt kuidas erinevaid elemente kujundada. Vaata, kuidas kujundamise menüüriba (navbar).
 
+Saada vähemalt 3 pilti ning kindlasti peavad vähemasti kõik nupud ja sisestusväljad kujundatud olema.
+
 Lae üles Githubi readme.md faili pildid kuidas rakenduse kujundasid ja saada Githubi repositooriumi link. Ilma piltideta repositooriumi readme-s kodutööd esitatuks ei loeta.
 
 **👉 Tähtaeg 25.10.2021 loengu ajaks**
